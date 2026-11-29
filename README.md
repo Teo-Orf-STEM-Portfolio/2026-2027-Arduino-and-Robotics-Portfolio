@@ -1,14 +1,14 @@
 # 2026-2027-Arduino-and-Robotics-Portfolio
-2026-2027 (Teo is 8-9 y.o.) - Transition to text-based programming (Arduino C++ &amp; Python), 3D CAD prototyping, FIRST LEGO League (FLL), and STEM research in Chania, Greece.
+2026-2027 (Teo is 8-9 y.o.) - Transition to text-based programming (Arduino C++ &amp; Python), 3D CAD prototyping, FIRST LEGO League (FLL), and STEM research at Pi:Lab, Chania, Greece.
 # 🤖 2026-2027 Arduino, Robotics & Engineering Portfolio
 
-**Engineer:** Teo Orfanidis (Age 8–9 | 3rd Grade / Γ' Δημοτικού)  
+**Engineer:** Teo Orfanidis (Age 8 | 3rd Grade / Γ' Δημοτικού)  
 **Location:** Chania, Crete, Greece  
 **Primary Lab:** pi:Lab (Digital Fabrication & Robotics Academy)  
 
 ---
 
-## 🎯 Academic & Technical Focus (2026–2027)
+## 🎯 Academic & Technical Focus (School Year 2026–2027)
 Building upon the foundational block-coding and mechanical principles documented in the [Early-STEM-Portfolio (2025–2026)](https://github.com), this repository tracks Teo's transition into **text-based programming, microcontroller hardware, and competitive robotics**:
 
 * **💻 Text-Based Programming (Arduino C++ & Python):** Moving beyond visual blocks into written code syntax, variables, loops, and hardware-software integration.
