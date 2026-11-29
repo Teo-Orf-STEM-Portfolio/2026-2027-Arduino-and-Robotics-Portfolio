@@ -41,9 +41,8 @@ Building upon the foundational block-coding and mechanical principles documented
 * **Gyroscope Stabilization:** Confirmed how critical multi-axis gyroscopes are for keeping robots balanced and moving accurately—a core skill for his upcoming **FIRST LEGO League (FLL)** builds.
 
 #### 📜 Credential & Field Artifacts
-
-* **Certificate:** `[View Planet TUC Space Engineer Certificate](./teo-tuc-planet-tuc-certificate-2026.png)`
-* **Mission Medal:** `[View Laser-Cut Wooden Mission Medal](./teo-tuc-wooden-medal-2026.jpg)`
-* **Field Observation 1:** `[View 35kg Humanoid Robot G](./teo-tuc-robot-g-2026.jpg)`
-* **Field Observation 2:** `[View Hydrogen-Powered Rally Race Car](./teo-tuc-hydrogen-race-car-2026.jpg)`
-* **Field Observation 3:** `[View Satellite Sun-Reflection Sea-Wave Measurement System](./teo-tuc-satellite-wave-sensor-2026.jpg)`
+* **Certificate:** [View Planet TUC Space Engineer Certificate](./teo-tuc-planet-tuc-certificate-2026.png)
+* **Mission Medal:** [View Laser-Cut Wooden Mission Medal](./teo-tuc-wooden-medal-2026.jpg)
+* **Field Observation 1:** [View 35kg Humanoid Robot G](./teo-tuc-robot-g-2026.jpg)
+* **Field Observation 2:** [View Hydrogen-Powered Rally Race Car](./teo-tuc-hydrogen-race-car-2026.jpg)
+* **Field Observation 3:** [View Satellite Sun-Reflection Sea-Wave Measurement System](./teo-tuc-satellite-wave-sensor-2026.jpg)
